@@ -1,0 +1,114 @@
+.sectionInquiry {
+  width: 100%;
+  max-width: 1180px;
+  margin: 20px auto;
+  padding: 50px 50px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  background: linear-gradient(135deg, #1a6fd8 0%, #0047b3 100%);
+  background-image: url("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200&h=400&fit=crop");
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  position: relative;
+}
+
+.sectionInquiry::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(13, 110, 253, 0.85) 0%, rgba(0, 60, 180, 0.85) 100%);
+  border-radius: 8px;
+}
+
+.inq-info {
+  flex: 1;
+  color: #fff;
+  max-width: 420px;
+  position: relative;
+  z-index: 1;
+}
+
+.inq-info h2 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 14px;
+}
+
+.inq-info p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+}
+
+.inq-form {
+  width: 380px;
+  flex-shrink: 0;
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  position: relative;
+  z-index: 1;
+}
+
+.inq-form h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.inq-form input,
+.inq-form textarea,
+.inq-form select {
+  width: 100%;
+  border: 1px solid #dee2e7;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 14px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+  outline: none;
+  font-family: inherit;
+}
+
+.inq-form input:focus,
+.inq-form textarea:focus {
+  border-color: #0d6efd;
+}
+
+.inq-form textarea {
+  height: 80px;
+  resize: none;
+}
+
+.inq-row {
+  display: flex;
+  gap: 10px;
+}
+
+.inq-row input {
+  flex: 2;
+}
+
+.inq-row select {
+  flex: 1;
+}
+
+.inq-form button {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #127fff 0%, #0067ff 100%);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.inq-form button:hover {
+  background: linear-gradient(180deg, #0e6ae0 0%, #0055cc 100%);
+}

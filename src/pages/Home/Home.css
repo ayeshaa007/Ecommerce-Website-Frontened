@@ -1,0 +1,8 @@
+.home {
+  background: #f7f7f7;
+  min-height: 100vh;
+}
+
+.home-content {
+  padding: 0 40px;
+}

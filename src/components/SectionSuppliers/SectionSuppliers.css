@@ -1,0 +1,44 @@
+.sectionSuppliers {
+  width: 100%;
+  max-width: 1180px;
+  margin: 20px auto;
+}
+
+.sectionSuppliers h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #1c1c1c;
+}
+
+.supplier-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+.supplier-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 6px 0;
+}
+
+.supplier-flag {
+  font-size: 26px;
+  flex-shrink: 0;
+}
+
+.supplier-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1c1c1c;
+  margin: 0 0 2px;
+}
+
+.supplier-site {
+  font-size: 12px;
+  color: #8b96a5;
+  margin: 0;
+}

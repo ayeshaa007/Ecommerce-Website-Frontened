@@ -1,0 +1,67 @@
+.sectionService {
+  width: 100%;
+  max-width: 1180px;
+  margin: 20px auto;
+}
+
+.sectionService h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #1c1c1c;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.service-card {
+  background: #fff;
+  border: 1px solid #dee2e7;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.service-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.service-img-wrap {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.service-img-wrap img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+.service-icon-circle {
+  position: absolute;
+  right: 10px;
+  bottom: -14px;
+  width: 44px;
+  height: 44px;
+  background: #e7f0ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 2px solid #fff;
+}
+
+.service-desc {
+  font-size: 14px;
+  color: #1c1c1c;
+  font-weight: 500;
+  line-height: 1.4;
+}

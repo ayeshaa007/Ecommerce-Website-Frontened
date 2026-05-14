@@ -1,0 +1,180 @@
+
+.authPage {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #F7FAFC;
+
+  padding: 40px 20px;
+}
+
+.authCard {
+  width: 100%;
+  max-width: 1000px;
+
+  min-height: 600px;
+
+  background: white;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  display: flex;
+
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* ================================================= */
+/* LEFT */
+/* ================================================= */
+
+.authLeft {
+  width: 45%;
+
+  background: linear-gradient(
+    180deg,
+    #127FFF 0%,
+    #005ADE 100%
+  );
+
+  color: white;
+
+  padding: 60px 40px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.authLeft h1 {
+  font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.authLeft p {
+  font-size: 16px;
+  line-height: 1.7;
+
+  margin-bottom: 40px;
+}
+
+.authLeft img {
+  width: 220px;
+  object-fit: contain;
+}
+
+/* ================================================= */
+/* RIGHT */
+/* ================================================= */
+
+.authRight {
+  flex: 1;
+
+  padding: 60px 50px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.authTabs {
+  display: flex;
+
+  margin-bottom: 35px;
+
+  border-bottom: 1px solid #DEE2E7;
+}
+
+.authTabs button {
+  flex: 1;
+
+  padding: 14px;
+
+  border: none;
+  background: transparent;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.activeTab {
+  color: #127FFF;
+
+  border-bottom: 2px solid #127FFF;
+}
+
+/* FORM */
+
+.authForm {
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+.authForm input {
+  height: 52px;
+
+  border: 1px solid #DEE2E7;
+  border-radius: 8px;
+
+  padding: 0 16px;
+
+  font-size: 15px;
+
+  outline: none;
+}
+
+.authForm input:focus {
+  border-color: #127FFF;
+}
+
+.authForm button {
+  height: 52px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #127FFF;
+  color: white;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.authForm button:hover {
+  background: #005ADE;
+}
+
+/* EXTRA */
+
+.switchText {
+  margin-top: 22px;
+
+  text-align: center;
+
+  font-size: 14px;
+
+  color: #505050;
+}
+
+.switchText span {
+  color: #127FFF;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}

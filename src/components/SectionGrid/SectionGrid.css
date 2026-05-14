@@ -1,0 +1,164 @@
+.sectionGrid {
+  display: flex;
+
+  width: 100%;
+  max-width: 1180px;
+
+  margin: 20px auto;
+
+  min-height: 260px;
+
+  border: 1px solid #DEE2E7;
+  border-radius: 8px;
+
+  background: #FFFFFF;
+
+  overflow: hidden;
+}
+
+/* ================================================= */
+/* 🔹 LEFT SIDE */
+/* ================================================= */
+
+.gridLeft {
+  width: 240px;
+
+  flex-shrink: 0;
+
+  padding: 24px 20px;
+
+  border-right: 1px solid #DEE2E7;
+
+  display: flex;
+  align-items: flex-start;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+}
+
+/* OVERLAY */
+
+.gridLeft::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.gridOverlay {
+  position: relative;
+  z-index: 2;
+}
+
+.gridOverlay h3 {
+  font-size: 20px;
+  font-weight: 700;
+
+  line-height: 1.3;
+
+  color: #1C1C1C;
+
+  margin-bottom: 18px;
+
+  width: 130px;
+}
+
+/* BUTTON */
+
+.source-btn {
+  background: #FFFFFF;
+
+  border: 1px solid #DEE2E7;
+
+  border-radius: 6px;
+
+  padding: 10px 16px;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.source-btn:hover {
+  background: #F7FAFC;
+}
+
+/* ================================================= */
+/* 🔹 RIGHT SIDE */
+/* ================================================= */
+
+.gridRight {
+  flex: 1;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* PRODUCT ITEM */
+
+.gridItem {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 12px;
+
+  border-right: 1px solid #DEE2E7;
+  border-bottom: 1px solid #DEE2E7;
+
+  cursor: pointer;
+
+  transition: 0.15s;
+}
+
+.gridItem:hover {
+  background: #F9FBFF;
+}
+
+/* REMOVE EXTRA BORDERS */
+
+.gridItem:nth-child(4n) {
+  border-right: none;
+}
+
+.gridItem:nth-last-child(-n + 4) {
+  border-bottom: none;
+}
+
+/* TEXT */
+
+.item-name {
+  font-size: 14px;
+  font-weight: 500;
+
+  color: #1C1C1C;
+
+  margin-bottom: 6px;
+
+  line-height: 1.3;
+}
+
+.item-price {
+  font-size: 13px;
+
+  color: #8B96A5;
+}
+
+/* IMAGE */
+
+.gridItem img {
+  width: 68px;
+  height: 68px;
+
+  object-fit: contain;
+}

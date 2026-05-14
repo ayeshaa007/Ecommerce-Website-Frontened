@@ -1,0 +1,55 @@
+.newsletter {
+  text-align: center;
+  background: #f7f7f7;
+  padding: 50px 20px;
+}
+
+.newsletter h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1c1c1c;
+  margin-bottom: 8px;
+}
+
+.newsletter p {
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 24px;
+}
+
+.newsletter-input {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #dee2e7;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.mail-icon {
+  padding: 0 12px;
+  font-size: 16px;
+}
+
+.newsletter-input input {
+  width: 280px;
+  padding: 12px 0;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.newsletter-input button {
+  padding: 12px 20px;
+  border: none;
+  background: #0d6efd;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.newsletter-input button:hover {
+  background: #0b5ed7;
+}
